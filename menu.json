@@ -1,0 +1,358 @@
+{
+    "Biryani": {
+        "Chicken Biryani Single": {
+            "price": 350,
+            "color": "#16a34a"
+        },
+        "Chicken Biryani Double": {
+            "price": 650,
+            "color": "#16a34a"
+        },
+        "Chicken Biryani Sada": {
+            "price": 200,
+            "color": "#16a34a"
+        },
+        "Chicken Biryani Sada Double": {
+            "price": 400,
+            "color": "#16a34a"
+        },
+        "Beef Biryani Single": {
+            "price": 480,
+            "color": "#C76461"
+        },
+        "Beef Biryani Double": {
+            "price": 900,
+            "color": "#C76461"
+        },
+        "Beef Biryani Sada": {
+            "price": 240,
+            "color": "#C76461"
+        },
+        "Beef Biryani Sada Double": {
+            "price": 460,
+            "color": "#C76461"
+        },
+        "Chicken Malai Boti Biryani Single": {
+            "price": 380,
+            "color": "#C97A59"
+        },
+        "Chicken Malai Boti Biryani Double": {
+            "price": 680,
+            "color": "#C97A59"
+        },
+        "Chicken Malai Boti Biryani Sada": {
+            "price": 240,
+            "color": "#C97A59"
+        },
+        "Chicken Malai Boti Biryani Sada Double": {
+            "price": 460,
+            "color": "#C97A59"
+        },
+        "Beef Boti Extra": {
+            "price": 100,
+            "color": "#1f2937"
+        },
+        "Chicken Boti Extra": {
+            "price": 120,
+            "color": "#1f2937"
+        },
+        "Raita": {
+            "price": 20,
+            "color": "#1f2937"
+        },
+        "Chatni": {
+            "price": 20,
+            "color": "#1f2937"
+        },
+        "Salad": {
+            "price": 50,
+            "color": "#1f2937"
+        },
+        "345 ml": {
+            "price": 90,
+            "color": "#1f2937"
+        },
+        "Large water": {
+            "price": 120,
+            "color": "#1f2937"
+        },
+        "Small Water": {
+            "price": 60,
+            "color": "#1f2937"
+        },
+        "Glass": {
+            "price": 5,
+            "color": "#1f2937"
+        },
+        "Sting": {
+            "price": 100,
+            "color": "#1f2937"
+        },
+        "1.5 Liter": {
+            "price": 220,
+            "color": "#1f2937"
+        },
+        "1 Liter": {
+            "price": 180,
+            "color": "#1f2937"
+        }
+    },
+    "Haleem": {
+        "Beef Haleem Single Plate": {
+            "price": 200,
+            "color": "#991b1b"
+        },
+        "Haleem Double": {
+            "price": 400,
+            "color": "#1f2937"
+        },
+        "Beef Shahi Haleem Single Balti": {
+            "price": 300,
+            "color": "#991b1b"
+        },
+        "Fry Naan": {
+            "price": 50,
+            "color": "#d97706"
+        },
+        "Saada Naan": {
+            "price": 30,
+            "color": "#d97706"
+        },
+        "Chapati": {
+            "price": 20,
+            "color": "#d97706"
+        }
+    },
+    "Roll & Paratha": {
+        "Chicken Boti Roll": {
+            "price": 240,
+            "color": "#22c55e"
+        },
+        "Chicken Cheese Roll": {
+            "price": 270,
+            "color": "#22c55e"
+        },
+        "Chicken Malai Roll": {
+            "price": 240,
+            "color": "#22c55e"
+        },
+        "Mayo Roll": {
+            "price": 300,
+            "color": "#22c55e"
+        },
+        "Hafiz Jumbo Roll": {
+            "price": 700,
+            "color": "#22c55e"
+        },
+        "Large Paratha (1 Pcs)": {
+            "price": 150,
+            "color": "#22c55e"
+        },
+        "Beef Boti Roll": {
+            "price": 240,
+            "color": "#ef4444"
+        },
+        "Beef Cheese Roll": {
+            "price": 280,
+            "color": "#ef4444"
+        },
+        "Beef Kabab Roll": {
+            "price": 240,
+            "color": "#ef4444"
+        },
+        "Reshmi Kabab Roll": {
+            "price": 270,
+            "color": "#ef4444"
+        },
+        "Small Paratha (1 Pcs)": {
+            "price": 80,
+            "color": "#ef4444"
+        }
+    },
+    "1Kg Matka Biryani": {
+        "Mutton Madrasi Matka Biryani": {
+            "price": 6800,
+            "color": "#15803d"
+        },
+        "Mutton Sindhi Matka Biryani": {
+            "price": 6800,
+            "color": "#15803d"
+        },
+        "Beef Madrasi Matka Biryani": {
+            "price": 4500,
+            "color": "#b91c1c"
+        },
+        "Beef Sindhi Matka Biryani": {
+            "price": 4500,
+            "color": "#b91c1c"
+        },
+        "Chicken Sindhi Matka Biryani": {
+            "price": 3000,
+            "color": "#f97316"
+        },
+        "Chicken Malai Matka Biryani": {
+            "price": 3200,
+            "color": "#f97316"
+        },
+        "Prawn Matka Biryani": {
+            "price": 5500,
+            "color": "#f97316"
+        },
+        "Fish Matka Biryani": {
+            "price": 5200,
+            "color": "#f97316"
+        },
+        "Chicken Madrasi Matka": {
+            "price": 3200,
+            "color": "#1f2937"
+        }
+    },
+    "Curry": {
+        "Beef Korma": {
+            "price": 2000,
+            "color": "#dc2626"
+        },
+        "Chicken Korma": {
+            "price": 2000,
+            "color": "#ea580c"
+        },
+        "Beef Kaju Qeema": {
+            "price": 2000,
+            "color": "#dc2626"
+        }
+    },
+    "BBQ (Barbecue)": {
+        "Chicken Tikka (Leg)": {
+            "price": 360,
+            "color": "#f97316"
+        },
+        "Chicken Tikka (Chest)": {
+            "price": 500,
+            "color": "#f97316"
+        },
+        "Chicken Bihari Boti": {
+            "price": 650,
+            "color": "#f97316"
+        },
+        "Chicken Malai Boti": {
+            "price": 700,
+            "color": "#f97316"
+        },
+        "Chicken Reshmi Kabab": {
+            "price": 640,
+            "color": "#f97316"
+        },
+        "Adaana Kabab": {
+            "price": 700,
+            "color": "#f97316"
+        },
+        "Beef Bihari Boti": {
+            "price": 700,
+            "color": "#b91c1c"
+        },
+        "Beef Seekh Kabab": {
+            "price": 650,
+            "color": "#b91c1c"
+        },
+        "Chicken Malai Tikka (Leg)": {
+            "price": 450,
+            "color": "#f97316"
+        },
+        "Chicken Malai Tikka (Chest)": {
+            "price": 550,
+            "color": "#f97316"
+        },
+        "Chicken Cheese Boti": {
+            "price": 700,
+            "color": "#f97316"
+        },
+        "Chandan Kabab": {
+            "price": 640,
+            "color": "#f97316"
+        },
+        "Turkish Kabab": {
+            "price": 650,
+            "color": "#f97316"
+        },
+        "Beef Cheesy Boti": {
+            "price": 750,
+            "color": "#b91c1c"
+        },
+        "Beef Dhaga Kabab": {
+            "price": 650,
+            "color": "#b91c1c"
+        },
+        "Beef Gola Kabab": {
+            "price": 650,
+            "color": "#b91c1c"
+        }
+    },
+    "Cold Drink": {
+        "1.5 Litre Cold Drink": {
+            "price": 220,
+            "color": "Purple"
+        },
+        "1 litre": {
+            "price": 180,
+            "color": "#1f2937"
+        },
+        "350 ML": {
+            "price": 90,
+            "color": "#1f2937"
+        },
+        "Sting": {
+            "price": 100,
+            "color": "#1f2937"
+        },
+        "Glass": {
+            "price": 5,
+            "color": "#1f2937"
+        }
+    },
+    "Water Bottle": {
+        "1.5 Litre Water": {
+            "price": 120,
+            "color": "Green"
+        },
+        "500 ML": {
+            "price": 60,
+            "color": "#1f2937"
+        }
+    },
+    "Platter": {
+        "2 Person Sizzling Platter": {
+            "price": 2000,
+            "color": "Orange"
+        },
+        "4 Person Platter": {
+            "price": 4000,
+            "color": "#1f2937"
+        },
+        "2 Person Chessy Platter": {
+            "price": 2500,
+            "color": "#1f2937"
+        },
+        "4 Person Chessy Platter": {
+            "price": 4500,
+            "color": "#1f2937"
+        }
+    },
+    "Desert": {
+        "Kheer": {
+            "price": 120,
+            "color": "Blue"
+        },
+        "Cream Cocktail": {
+            "price": 150,
+            "color": "#1f2937"
+        },
+        "Lab-e-Khaas": {
+            "price": 150,
+            "color": "#1f2937"
+        },
+        "Peach Delight": {
+            "price": 150,
+            "color": "#1f2937"
+        }
+    }
+}
